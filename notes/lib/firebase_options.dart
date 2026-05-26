@@ -23,9 +23,15 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        return ios;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for ios - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.macOS:
-        return macos;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for macos - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.windows:
         return windows;
       case TargetPlatform.linux:
@@ -41,48 +47,28 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyADhzhpzBuPR4PAut9cTYN_EfAq3eEUsP4',
-    appId: '1:938448893479:web:1a40fedbcfb29a5fa10002',
-    messagingSenderId: '938448893479',
-    projectId: 'notes-30fb3',
-    authDomain: 'notes-30fb3.firebaseapp.com',
-    storageBucket: 'notes-30fb3.firebasestorage.app',
-    measurementId: 'G-E9MBJ4FL0K',
+    apiKey: 'AIzaSyCMxQwfRqEOVuEzOvWMQFJALPGwElBrbaU',
+    appId: '1:590015514136:web:9f74cd0edabeee9872656d',
+    messagingSenderId: '590015514136',
+    projectId: 'notes-f0757',
+    authDomain: 'notes-f0757.firebaseapp.com',
+    storageBucket: 'notes-f0757.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBo-Cz3qTio31aIhk5Zl-sNoNQ_8nyB2EM',
-    appId: '1:938448893479:android:f5fbb394d2cb9fc1a10002',
-    messagingSenderId: '938448893479',
-    projectId: 'notes-30fb3',
-    storageBucket: 'notes-30fb3.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCSVckkbQ9mA0EL1_0cLdRJDZnZScHFsZY',
-    appId: '1:938448893479:ios:c6d2351925adca7ea10002',
-    messagingSenderId: '938448893479',
-    projectId: 'notes-30fb3',
-    storageBucket: 'notes-30fb3.firebasestorage.app',
-    iosBundleId: 'com.example.notes',
-  );
-
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCSVckkbQ9mA0EL1_0cLdRJDZnZScHFsZY',
-    appId: '1:938448893479:ios:c6d2351925adca7ea10002',
-    messagingSenderId: '938448893479',
-    projectId: 'notes-30fb3',
-    storageBucket: 'notes-30fb3.firebasestorage.app',
-    iosBundleId: 'com.example.notes',
+    apiKey: 'AIzaSyCtzM_rmvagOS67W4clevkxxmq82fWb_O8',
+    appId: '1:590015514136:android:7f79ef7b080388f372656d',
+    messagingSenderId: '590015514136',
+    projectId: 'notes-f0757',
+    storageBucket: 'notes-f0757.firebasestorage.app',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyADhzhpzBuPR4PAut9cTYN_EfAq3eEUsP4',
-    appId: '1:938448893479:web:6c01adc399fc2a86a10002',
-    messagingSenderId: '938448893479',
-    projectId: 'notes-30fb3',
-    authDomain: 'notes-30fb3.firebaseapp.com',
-    storageBucket: 'notes-30fb3.firebasestorage.app',
-    measurementId: 'G-M61BKHRH4R',
+    apiKey: 'AIzaSyCMxQwfRqEOVuEzOvWMQFJALPGwElBrbaU',
+    appId: '1:590015514136:web:b47a2fcf6e1329c472656d',
+    messagingSenderId: '590015514136',
+    projectId: 'notes-f0757',
+    authDomain: 'notes-f0757.firebaseapp.com',
+    storageBucket: 'notes-f0757.firebasestorage.app',
   );
 }
